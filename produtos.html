@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Produtos - La Luna</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<!-- cabeçalho principal -->
+	<header>
+		<img src="imagens/lalunalogo.png" alt="La Luna Biscuit" class="logo">
+		
+	
+	<!-- menu de navegação -->
+		<nav class="menu">
+			<ul>
+				<li><a href="index.html">Início</a></li>
+				<li><a href="produtos.html">Produtos</a></li>
+				<li><a href="contatos.html">Contato</a></li>
+			</ul>
+		</nav>
+
+	</header>
+
+	<!-- seção de produtos -->
+	<section id="produtos">
+        <h2>Nossos colecionáveis</h2>
+        <p>Conheça algumas das peças artesanais criadas pela La Luna.</p>
+		
+		<!-- produtos -->
+		<div class="vitrine">
+		<!-- produto 1 -->
+			<div class="produto">
+			<img src="imagens/1.JPEG" alt="Miniatura artesanal 1">
+			<h3>Miniatura artesanal Evelyn Hugo</h3>
+			<p><b>Preço: R$ 80,00</b></p>
+			
+			<a href="https://www.instagram.com/laluna.biscuit"
+			class="botaoEncomendar"
+			target="_blank">
+			Encomendar
+			</a>
+			
+			<button class="botaoDetalhes" onclick="mostrarDetalhes(0)">
+				Ver detalhes
+			</button>
+		
+			<p class="detalhesProduto" id="detalhes0"></p>
+		</div>
+		<!-- produto 2 -->
+		<div class="produto">
+			<img src="imagens/IMG_2.JPEG" alt="Miniatura artesanal 2">
+			<h3>Miniatura artesanal Quico</h3>
+			<p><b>Preço: R$ 80,00</b></p>
+			
+			<a href="https://www.instagram.com/laluna.biscuit"
+			class="botaoEncomendar"
+			target="_blank">
+			Encomendar
+			</a>
+			
+			<button class="botaoDetalhes" onclick="mostrarDetalhes(1)">
+				Ver detalhes
+			</button>
+		
+		<p class="detalhesProduto" id="detalhes1"></p>
+		</div>
+		<!-- produto 3 -->
+		<div class="produto">
+			<img src="imagens/IMG_3.JPEG" alt="Miniatura artesanal 3">
+			<h3>Miniatura artesanal Anne with an E</h3>
+			<p><b>Preço: R$ 95,00</b></p>
+			
+			<a href="https://www.instagram.com/laluna.biscuit"
+			class="botaoEncomendar"
+			target="_blank">
+			Encomendar
+			</a>
+			
+			<button class="botaoDetalhes" onclick="mostrarDetalhes(2)">
+				Ver detalhes
+			</button>
+		
+			<p class="detalhesProduto" id="detalhes2"></p>
+		</div>
+		<!-- produto 4 -->
+		<div class="produto">
+			<img src="imagens/4.JPEG" alt="Miniatura artesanal 4">
+			<h3>Miniatura artesanal Number Five</h3>
+			<p><b>Preço: R$ 80,00</b></p>
+			
+			<a href="https://www.instagram.com/laluna.biscuit"
+			class="botaoEncomendar"
+			target="_blank">
+			Encomendar
+			</a>
+			
+			<button class="botaoDetalhes" onclick="mostrarDetalhes(3)">
+				Ver detalhes
+			</button>
+		
+			<p class="detalhesProduto" id="detalhes3"></p>
+		</div>
+	
+	</div>
+	
+	</section>
+	
+	<!-- rodapé -->
+	<footer>
+		<p>&copy; 2026 La Luna Biscuit. Todos os direitos reservados.</p>
+	</footer>
+	
+	<script src="./script.js" defer></script>
+</body>
+</html>

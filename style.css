@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    background-color: #FAF8FC;
+    color: #4B3B59;
+    line-height: 1.6;
+	overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1, h2, h3 {
+    font-family: 'Pacifico', cursive;
+    font-weight: normal;
+    color: #BB84D9;
+}
+
+/* cabeçalho */
+
+header {
+    min-height: 110px;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    width: 190px;
+    max-height: 90px;
+    object-fit: contain;
+}
+
+/* menu de navegação */
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav a {
+    color: #A66BBD;
+    font-size: 16px;
+    padding: 10px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: white;
+    background-color: #BB84D9;
+}
+
+/* banner */
+
+#destaque {
+    position: relative;
+    width: 100%;
+}
+
+#destaque img {
+    width: 100%;
+    height: auto;
+}
+
+.textoDestaque {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    max-width: 450px;
+    text-align: left;
+}
+
+.textoDestaque h1 {
+    font-size: 42px;
+}
+
+.textoDestaque p {
+    font-size: 19px;
+}
+
+/* botões */
+
+.botaoConhecer,
+.botaoEncomendar,
+.linkInstagram {
+    display: inline-block;
+    background-color: #BB84D9;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    transition: background-color 0.3s;
+}
+
+.botaoConhecer:hover,
+.botaoEncomendar:hover,
+.linkInstagram:hover {
+    background-color: #563879;
+}
+
+/* apresentação */
+
+.apresentacao {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.apresentacao h2,
+#sobre h2,
+#produtos h2,
+#contato h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.categoria {
+    padding: 30px 20px;
+    background-color: white;
+    border: 1px solid #E9DDF7;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(75, 59, 89, 0.07);
+}
+
+.categoria h3 {
+    font-size: 22px;
+    margin: 0;
+}
+
+/* sobre nós */
+
+#sobre {
+    margin: 40px 7%;
+    text-align: center;
+}
+
+.sobre {
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #E9DDF7;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(75, 59, 89, 0.07);
+}
+
+/* página produtos */
+
+#produtos {
+    padding: 10px 7%;
+    text-align: center;
+}
+
+#produtos > p {
+    margin-bottom: 35px;
+}
+
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #E9DDF7;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(75, 59, 89, 0.07);
+}
+
+.produto img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.produto h3 {
+    font-size: 19px;
+    margin: 18px 0 8px;
+}
+
+.produto p {
+    margin: 8px 0 15px;
+}
+
+.botaoEncomendar {
+    margin-bottom: 12px;
+}
+
+.botaoDetalhes {
+    padding: 10px 20px;
+    background-color: #F3ECF8;
+    color: #563879;
+    border: 1px solid #DCC8EA;
+    border-radius: 20px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.botaoDetalhes:hover {
+    background-color: #E9DDF7;
+}
+
+.detalhesProduto {
+    font-size: 14px;
+}
+
+/* página contato */
+
+#contato {
+	width: 90%;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #FFFFFF;
+    border: 1px solid #E9DDF7;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(75, 59, 89, 0.07);
+    text-align: center;
+}
+
+#contato form {
+    margin-top: 30px;
+    text-align: left;
+}
+
+#contato label {
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+#contato input[type="text"],
+#contato input[type="email"],
+#contato textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DCC8EA;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #4B3B59;
+    background-color: #FAF8FC;
+}
+
+#contato textarea {
+    resize: vertical;
+}
+
+#contato input:focus,
+#contato textarea:focus {
+    outline: none;
+    border-color: #B37BC3;
+}
+
+#contato input[type="submit"] {
+    padding: 12px 22px;
+    background-color: #BB84D9;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contato input[type="submit"]:hover {
+    background-color: #563879;
+}
+
+/* redes sociais */
+
+body > h3 {
+    text-align: center;
+    font-size: 24px;
+}
+
+.linkInstagram {
+    display: table;
+    margin: 10px auto 45px;
+}
+
+/* rodapé */
+
+footer {
+    margin-top: 40px;
+    padding: 18px;
+    background-color: #FAF8FC;
+    color: #4B3B59;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* mobile */
+
+@media (max-width: 900px) {
+	
+	header {
+        gap: 10px;
+        padding: 15px 3%;
+    }
+
+    .logo {
+        width: 120px;
+    }
+
+    .vitrine {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .textoDestaque {
+        left: 4%;
+        top: 45%;
+        max-width: 55%;
+    }
+
+    .textoDestaque h1 {
+        font-size: 16px;
+    }
+
+    .textoDestaque p {
+        font-size: 10px;
+    }
+
+    .textoDestaque .botaoConhecer {
+        font-size: 9px;
+        padding: 5px 7px;
+    }
+
+    header nav ul {
+        gap: 10px;
+    }
+
+	header nav a {
+		padding: 8px;
+		font-size: 16px;
+		font-weight: 500;
+}
+
+    .apresentacao {
+        padding: 20px 5%;
+    }
+
+    .apresentacao h2,
+    #sobre h2 {
+        font-size: 23px;
+        margin-bottom: 20px;
+    }
+
+    .categorias {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .categoria {
+        padding: 20px;
+    }
+
+    .categoria h3 {
+        font-size: 19px;
+    }
+
+    .categoria p {
+        font-size: 14px;
+    }
+
+    #sobre {
+        margin: 30px 5%;
+    }
+
+    .sobre {
+        padding: 20px;
+    }
+
+    .sobre p {
+        font-size: 14px;
+    }
+
+    #contato {
+        width: 90%;
+        margin: 30px auto;
+        padding: 25px;
+    }
+	
+	#produtos {
+		padding: 8px 5%;
+	}
+	
+	#produtos h2 {
+    margin-top: 0;
+}
